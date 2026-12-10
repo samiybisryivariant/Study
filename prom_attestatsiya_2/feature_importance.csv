@@ -1,0 +1,15 @@
+Признак,Важность,Доля важности
+account_age_days,780.0,0.29579067121729236
+avg_session_duration_min_30d,645.0,0.2445961319681456
+notifications_sent_30d,316.0,0.11983314372392871
+notification_open_rate_30d,203.0,0.0769814182783466
+total_events_30d_capped,174.0,0.06598407281001138
+search_events_30d,167.0,0.06332954114524081
+session_count_30d_capped,117.0,0.04436860068259386
+product_view_events_30d,107.0,0.04057641259006447
+distinct_active_days_30d,66.0,0.02502844141069397
+notifications_opened_30d,62.0,0.023511566173682216
+avg_review_rating_30d,0.0,0.0
+review_count_30d,0.0,0.0
+is_thin_history_0,0.0,0.0
+is_thin_history_1,0.0,0.0
